@@ -4,25 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ae84a70d-d349-4212-a7ca-368cf1171138" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/documents/2024106575256.pdf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/documents/2123ba92037064f7fdcadbedf6f037f4.pdf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/documents/9a10695709f04ddab18bb930c8889578.pdf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/documents/Copy-of-Copy-of-Feature-Images-1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/documents/Xiaoyuan-Yan-Economics-3.pdf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/documents/b0afcee071bc253de216d1f2e7ed1f47.pdf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/documents/background.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/documents/logo.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/documents/logo.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/documents/xavier-logo.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/script.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/styles.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xavilab-vpn.iml" afterDir="false" />
+    <list default="true" id="ae84a70d-d349-4212-a7ca-368cf1171138" name="Changes" comment="update">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -40,6 +24,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Xavi-Yan&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Xavi-Yan/xavilab-vpn.git&quot;,
+    &quot;accountId&quot;: &quot;4ee24767-958a-4cec-b546-31224bda8795&quot;
+  }
+}</component>
   <component name="GoLibraries">
     <option name="indexEntireGoPath" value="true" />
   </component>
@@ -112,12 +108,34 @@
       <workItem from="1753765970046" duration="598000" />
       <workItem from="1754192402457" duration="54000" />
       <workItem from="1761506087507" duration="44000" />
-      <workItem from="1761509108605" duration="51000" />
+      <workItem from="1761509108605" duration="1157000" />
+      <workItem from="1761593447466" duration="76000" />
     </task>
+    <task id="LOCAL-00001" summary="update">
+      <option name="closed" value="true" />
+      <created>1761509187619</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1761509187619</updated>
+    </task>
+    <task id="LOCAL-00002" summary="update">
+      <option name="closed" value="true" />
+      <created>1761509372091</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1761509372091</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="update" />
+    <option name="LAST_COMMIT_MESSAGE" value="update" />
   </component>
   <component name="VgoProject">
     <integration-enabled>false</integration-enabled>
