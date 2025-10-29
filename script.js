@@ -172,3 +172,67 @@ window.addEventListener('scroll', () => {
     const globe = document.querySelector('.globe-animation');
     globe.style.transform = `translateY(${scrolled * 0.2}px)`;
 });
+
+// Newsletter form handling
+const newsletterForm = document.getElementById('newsletter-form');
+const newsletterMessage = document.getElementById('newsletter-message');
+
+if (newsletterForm) {
+    newsletterForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const email = document.getElementById('newsletter-email').value.trim();
+        const firstName = document.getElementById('newsletter-name').value.trim();
+        const submitBtn = newsletterForm.querySelector('.newsletter-btn');
+        const btnText = submitBtn.querySelector('.btn-text');
+        const btnLoading = submitBtn.querySelector('.btn-loading');
+
+        // Clear previous messages
+        newsletterMessage.textContent = '';
+        newsletterMessage.className = 'newsletter-message';
+
+        // Show loading state
+        btnText.style.display = 'none';
+        btnLoading.style.display = 'inline-block';
+        submitBtn.disabled = true;
+
+        try {
+            const response = await fetch('/newsletter/subscribe', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({
+                    email: email,
+                    first_name: firstName
+                })
+            });
+
+            const data = await response.json();
+
+            if (response.ok) {
+                // Success
+                newsletterMessage.textContent = data.message || 'Please check your email to confirm your subscription.';
+                newsletterMessage.className = 'newsletter-message success';
+                newsletterForm.reset();
+            } else {
+                // Error
+                if (response.status === 429) {
+                    newsletterMessage.textContent = data.error || 'Too many attempts. Please try again later.';
+                } else {
+                    newsletterMessage.textContent = data.error || 'Something went wrong. Please try again.';
+                }
+                newsletterMessage.className = 'newsletter-message error';
+            }
+        } catch (error) {
+            console.error('Newsletter signup error:', error);
+            newsletterMessage.textContent = 'Network error. Please check your connection and try again.';
+            newsletterMessage.className = 'newsletter-message error';
+        } finally {
+            // Reset button state
+            btnText.style.display = 'inline-block';
+            btnLoading.style.display = 'none';
+            submitBtn.disabled = false;
+        }
+    });
+}
